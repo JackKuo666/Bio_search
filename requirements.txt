@@ -1,0 +1,13 @@
+streamlit
+pandas
+torch==2.2
+numpy<2.0
+sentence-transformers
+transformers
+plotly
+python-doi
+groq
+fastapi 
+uvicorn
+python-dotenv
+openai

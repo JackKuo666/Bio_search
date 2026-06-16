@@ -1,0 +1,27 @@
+2025-03-17 16:58:19.921 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:19.922 
+  [33m[1mWarning:[0m to view this Streamlit app on a browser, run it with the following
+  command:
+
+    streamlit run fast_api_bio_and_med_Rxiv_search.py [ARGUMENTS]
+2025-03-17 16:58:19.922 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:19.923 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:20.423 Thread 'Thread-1': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:20.423 Thread 'Thread-1': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:21.836 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:21.836 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+INFO:     Started server process [188637]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-03-17 16:58:31.629 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2025-03-17 16:58:31.629 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Existing bio data shape: (297902, 14), Existing bio embeddings shape: (297902, 128)
+Existing med data shape: (69296, 14), Existing med embeddings shape: (69296, 128)
+Existing data shape: (367198, 14), Existing embeddings shape: (367198, 128)
+df_updates_list bio:  1
+df_updates_list add med:  2
+Combind data shape: (367186, 14), Combind embeddings shape: (367186, 128)
+Embedding took 0.48 seconds.
+Search took 0.52 seconds.
+INFO:     127.0.0.1:57394 - "GET /search?query=am&num_to_show=3 HTTP/1.1" 200 OK

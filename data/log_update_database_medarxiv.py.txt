@@ -1,0 +1,9 @@
+using interval: 2025-03-16/2025-03-17
+Fetched 5 papers for block 2025-03-16/2025-03-17. Total fetched: 5.
+Saved data block to db_update_json_med/details_data_250316_250317.json
+json_files <class 'list'>: [PosixPath('db_update_json_med/details_data_250316_250317.json')]
+Processed and saved details_data_250316_250317.json to details_data_250316_250317.parquet
+Loaded unprocessed Parquet file: details_data_250316_250317.parquet
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.86it/s]
+Saved embeddings embed_update_med/details_data_250316_250317
+Directory 'db_update_json_med' and its contents have been removed.
